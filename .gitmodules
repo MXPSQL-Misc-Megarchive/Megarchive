@@ -23,8 +23,8 @@
 	path = aircons/gree
 	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Gree.git
 [submodule "aircons/aircons/carrier"]
-	path = aircons/aircons/carrier
+	path = aircons/carrier
 	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Carrier.git
 [submodule "aircons/aircons/delonghi"]
-	path = aircons/aircons/delonghi
+	path = aircons/delonghi
 	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.delonghi.git
