@@ -31,3 +31,9 @@
 [submodule "haier"]
 	path = aircons/haier
 	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Haier.git
+[submodule "aircons/funjitsu"]
+	path = aircons/funjitsu
+	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Funjitsu.git
+[submodule "aircons/mitsubishi"]
+	path = aircons/mitsubishi
+	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Mitsubishi.git
