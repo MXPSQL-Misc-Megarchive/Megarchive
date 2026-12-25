@@ -28,3 +28,6 @@
 [submodule "aircons/aircons/delonghi"]
 	path = aircons/delonghi
 	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.delonghi.git
+[submodule "haier"]
+	path = aircons/haier
+	url = https://github.com/MXPSQL-Misc-Megarchive/Aircons.Haier.git
